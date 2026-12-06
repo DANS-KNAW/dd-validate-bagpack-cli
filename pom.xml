@@ -26,7 +26,7 @@
     </parent>
 
     <artifactId>dd-validate-bagpack-cli</artifactId>
-    <version>0.2.3-SNAPSHOT</version>
+    <version>1.0.0-SNAPSHOT</version>
 
     <name>DD Validate BagPack CLI</name>
     <description>Command-line client for validating BagPacks</description>
